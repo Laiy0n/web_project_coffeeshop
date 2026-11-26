@@ -36,4 +36,4 @@ A página tem quatro secções:
 
 ## Como ver o projeto
 
-Abre o ficheiro `index.html` no browser.
+https://laiy0n.github.io/web_project_coffeeshop/
